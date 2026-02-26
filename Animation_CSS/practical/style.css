@@ -1,0 +1,17 @@
+.box{
+    margin: 100px;
+    width: 200px;
+    height: 200px;
+    background-color: #000;
+    animation: move 2s 3 forwards;
+}
+@keyframes move {
+    from{
+        background-color: #000;
+        transform: translate(0, 0) rotate(0deg);
+    }
+    to{
+        background-color: #f00;
+        transform: translate(400px) rotate(360deg);
+    } 
+}

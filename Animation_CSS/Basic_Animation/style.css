@@ -1,0 +1,36 @@
+.box{
+    width: 100px;
+    height: 100px;
+    background-color: blue;
+    animation: moveBox 1s infinite;
+}
+@keyframes moveBox {
+    from {
+        transform: translateX(0);
+    }
+    to {
+        transform: translateX(200px);
+    }
+}
+
+.box2{
+    width: 100px;
+    height: 100px;
+    background-color: red;
+    border-radius: 50%;
+    animation: colorChange 4s infinite, moveBox 2s infinite;
+}
+@keyframes colorChange {
+    0% {
+        background-color: red;
+    }
+    25% {
+        background-color: orange;
+    }
+    50% {
+        background-color: yellow;
+    }
+    100% {
+        background-color: green;
+    }
+}

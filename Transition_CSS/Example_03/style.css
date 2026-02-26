@@ -1,0 +1,13 @@
+.container{
+    height: 100vh; 
+  display: flex;
+  justify-content: center; 
+  align-items: center;  
+}
+.image img{
+    transition:ease-in-out 1s;
+}
+.image img:hover{
+    cursor: pointer;
+    transform: rotateZ(360deg) scale(1.3);
+}
